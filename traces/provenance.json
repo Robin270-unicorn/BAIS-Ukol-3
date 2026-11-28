@@ -1,0 +1,22 @@
+{
+  "runtime": "llama-b12835-bin-win-cpu-x64.zip",
+  "runtime_sha256": "be1493ce6ea53672105edf5a821ea2dc7c812a8e596e1aa31347313699afb3e7",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "model_source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "capture_backend": "llama.cpp /v1/chat/completions, CPU, context 8192, 8 threads",
+  "source_sha256": {
+    "export_schemas.py": "2ce9ede74dcba503c840ea53ccc39bf90ac7842863889606b5afb42fd9cc2343",
+    "plan.py": "695911f4f418521b4d9cc9a072c0e8560ad9461593793bedcb45f20a6ecdc24e",
+    "tests/test_agent.py": "ae964d25459ccf23334577424994822d46ca60515c551d0b68cdc36cf40be01b",
+    "tests/test_llm.py": "deb2aa0227ad025527a6d897099394562cd88f3c5269420cfd9d8dee43f75911",
+    "travel_agent/__init__.py": "ae7cbe3d71c231e405dd0db00185bf846769a6801b72c084497d1781c31b7920",
+    "travel_agent/agent.py": "a22e8d37014568d42b0aea056e4763c4a3296722907733f9792c99f699212b2b",
+    "travel_agent/llm.py": "e2a38ee4af7b1bac0736c3adda648500ae49a8ca3715884e0c328fdd4063eaac",
+    "travel_agent/request.py": "f71125edd8079d862d40b7bb0fdb88a0d2a736f5e34f785e5b99daa10b121ecb",
+    "travel_agent/schemas.py": "3278d7b72a13de6308daeea59d66903bcc34b1e118eecf67f317267250e918ac",
+    "travel_agent/tools.py": "2952dab0472e1364d5448d156ad2ecdd63f802585111bacfd13bae3826d4ecb2",
+    "travel_agent/validation.py": "e89625abd19bcc3aed9ae223f70f83e97e2e08760e689928919a7cae67a62cc3",
+    "verify_traces.py": "56b9f0dc382b5112f129fc8236638c8c489bfd14349bc9b306bfaf71cea2ddf7"
+  }
+}

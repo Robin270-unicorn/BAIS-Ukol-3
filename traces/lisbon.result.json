@@ -1,0 +1,154 @@
+{
+  "status": "success",
+  "steps": 6,
+  "itinerary": {
+    "destination": "Lisbon",
+    "origin": "Prague",
+    "start_date": "2027-05-10",
+    "end_date": "2027-05-12",
+    "travelers": 1,
+    "currency": "EUR",
+    "simulated": true,
+    "preferences": {
+      "pace": "balanced",
+      "interests": [
+        "culture",
+        "history",
+        "nature"
+      ],
+      "dietary": "vegetarian"
+    },
+    "flight": {
+      "id": "LIS-F1",
+      "name": "Demo Air Economy",
+      "return_price_eur": 185
+    },
+    "hotel": {
+      "id": "LIS-H1",
+      "name": "Demo Riverside Guesthouse",
+      "nightly_eur": 65,
+      "nights": 2
+    },
+    "days": [
+      {
+        "date": "2027-05-10",
+        "weather": "sunny",
+        "activities": [
+          {
+            "time": "10:00",
+            "id": "LIS-A1",
+            "name": "Demo City Museum",
+            "interest": "culture",
+            "indoor": true,
+            "price_eur": 12,
+            "duration_hours": 2
+          },
+          {
+            "time": "14:00",
+            "id": "LIS-A2",
+            "name": "Demo History Gallery",
+            "interest": "history",
+            "indoor": true,
+            "price_eur": 8,
+            "duration_hours": 2
+          }
+        ],
+        "free_time": "Unscheduled time for rest; no extra paid activities are assumed.",
+        "meals": {
+          "dietary": "vegetarian",
+          "daily_eur": 30,
+          "description": "Demo vegetarian cafe: three meat-free meals"
+        },
+        "local_transport_eur": 8,
+        "day_total_eur": 58
+      },
+      {
+        "date": "2027-05-11",
+        "weather": "rain",
+        "activities": [
+          {
+            "time": "10:00",
+            "id": "LIS-A5",
+            "name": "Demo Botanical Pavilion",
+            "interest": "nature",
+            "indoor": true,
+            "price_eur": 5,
+            "duration_hours": 2
+          },
+          {
+            "time": "14:00",
+            "id": "LIS-A7",
+            "name": "Demo Local Art Gallery",
+            "interest": "culture",
+            "indoor": true,
+            "price_eur": 0,
+            "duration_hours": 2
+          }
+        ],
+        "free_time": "Unscheduled time for rest; no extra paid activities are assumed.",
+        "meals": {
+          "dietary": "vegetarian",
+          "daily_eur": 30,
+          "description": "Demo vegetarian cafe: three meat-free meals"
+        },
+        "local_transport_eur": 8,
+        "day_total_eur": 43
+      },
+      {
+        "date": "2027-05-12",
+        "weather": "sunny",
+        "activities": [
+          {
+            "time": "10:00",
+            "id": "LIS-A3",
+            "name": "Demo Riverside Garden",
+            "interest": "nature",
+            "indoor": false,
+            "price_eur": 0,
+            "duration_hours": 2
+          },
+          {
+            "time": "14:00",
+            "id": "LIS-A4",
+            "name": "Demo Old Town Walk",
+            "interest": "history",
+            "indoor": false,
+            "price_eur": 0,
+            "duration_hours": 2
+          }
+        ],
+        "free_time": "Unscheduled time for rest; no extra paid activities are assumed.",
+        "meals": {
+          "dietary": "vegetarian",
+          "daily_eur": 30,
+          "description": "Demo vegetarian cafe: three meat-free meals"
+        },
+        "local_transport_eur": 8,
+        "day_total_eur": 38
+      }
+    ],
+    "budget": {
+      "limit_eur": 550,
+      "breakdown": {
+        "round_trip_flight_eur": 185,
+        "lodging_eur": 130,
+        "food_eur": 90,
+        "local_transport_eur": 24,
+        "activities_eur": 25,
+        "reserve_eur": 30
+      },
+      "total_eur": 484,
+      "remaining_eur": 66,
+      "within_budget": true
+    },
+    "skipped_activities": [],
+    "assumptions": [
+      "Fictional teaching data; no bookings or live quotes.",
+      "One adult; whole EUR; return flight and lodging include assumed fees.",
+      "Arrive at 08:00 on day one; return flight at 21:00 on the last day.",
+      "Daily transport allowance includes simulated airport transfers.",
+      "Meal allowance covers three meals per day; no extra purchases assumed.",
+      "Reserve is included in the total. Weather cycles are synthetic, not forecasts."
+    ]
+  }
+}

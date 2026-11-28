@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "destination": {
+      "type": "string",
+      "minLength": 1
+    },
+    "start_date": {
+      "type": "string",
+      "minLength": 1
+    },
+    "end_date": {
+      "type": "string",
+      "minLength": 1
+    },
+    "budget_eur": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "pace": {
+      "type": "string",
+      "enum": [
+        "relaxed",
+        "balanced",
+        "busy"
+      ]
+    },
+    "interests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "culture",
+          "history",
+          "nature",
+          "food"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "dietary": {
+      "type": "string",
+      "enum": [
+        "any",
+        "vegetarian",
+        "vegan",
+        "gluten_free"
+      ]
+    }
+  },
+  "required": [
+    "origin",
+    "destination",
+    "start_date",
+    "end_date",
+    "budget_eur",
+    "pace",
+    "interests",
+    "dietary"
+  ],
+  "additionalProperties": false
+}

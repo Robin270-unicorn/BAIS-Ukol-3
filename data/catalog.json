@@ -1,0 +1,55 @@
+{
+  "source": "Fictional teaching fixtures. All prices, venues, availability and weather are simulated; no live travel data.",
+  "cities": {
+    "Lisbon": {
+      "flights": [
+        {"id":"LIS-F1","name":"Demo Air Economy","return_price_eur":185},
+        {"id":"LIS-F2","name":"Demo Air Flex","return_price_eur":260}
+      ],
+      "hotels": [
+        {"id":"LIS-H1","name":"Demo Riverside Guesthouse","nightly_eur":65},
+        {"id":"LIS-H2","name":"Demo Central Hotel","nightly_eur":110},
+        {"id":"LIS-H3","name":"Demo Premium Hotel","nightly_eur":190}
+      ],
+      "weather": ["sunny","rain","sunny","cloudy","rain","sunny","cloudy"],
+      "activities": [
+        {"id":"LIS-A1","name":"Demo City Museum","interest":"culture","indoor":true,"price_eur":12,"duration_hours":2},
+        {"id":"LIS-A2","name":"Demo History Gallery","interest":"history","indoor":true,"price_eur":8,"duration_hours":2},
+        {"id":"LIS-A3","name":"Demo Riverside Garden","interest":"nature","indoor":false,"price_eur":0,"duration_hours":2},
+        {"id":"LIS-A4","name":"Demo Old Town Walk","interest":"history","indoor":false,"price_eur":0,"duration_hours":2},
+        {"id":"LIS-A5","name":"Demo Botanical Pavilion","interest":"nature","indoor":true,"price_eur":5,"duration_hours":2},
+        {"id":"LIS-A6","name":"Demo Food Market","interest":"food","indoor":true,"price_eur":0,"duration_hours":1},
+        {"id":"LIS-A7","name":"Demo Local Art Gallery","interest":"culture","indoor":true,"price_eur":0,"duration_hours":2}
+      ]
+    },
+    "Rome": {
+      "flights": [
+        {"id":"ROM-F1","name":"Demo Air Economy","return_price_eur":160},
+        {"id":"ROM-F2","name":"Demo Air Flex","return_price_eur":245}
+      ],
+      "hotels": [
+        {"id":"ROM-H1","name":"Demo Garden Guesthouse","nightly_eur":55},
+        {"id":"ROM-H2","name":"Demo Central Hotel","nightly_eur":95},
+        {"id":"ROM-H3","name":"Demo Premium Hotel","nightly_eur":175}
+      ],
+      "weather": ["rain","sunny","cloudy","sunny","rain","cloudy","sunny"],
+      "activities": [
+        {"id":"ROM-A1","name":"Demo History Museum","interest":"history","indoor":true,"price_eur":10,"duration_hours":2},
+        {"id":"ROM-A2","name":"Demo Sculpture Gallery","interest":"culture","indoor":true,"price_eur":6,"duration_hours":2},
+        {"id":"ROM-A3","name":"Demo Public Gardens","interest":"nature","indoor":false,"price_eur":0,"duration_hours":2},
+        {"id":"ROM-A4","name":"Demo Heritage Walk","interest":"history","indoor":false,"price_eur":0,"duration_hours":2},
+        {"id":"ROM-A5","name":"Demo Covered Garden","interest":"nature","indoor":true,"price_eur":4,"duration_hours":2},
+        {"id":"ROM-A6","name":"Demo Food Market","interest":"food","indoor":true,"price_eur":0,"duration_hours":1},
+        {"id":"ROM-A7","name":"Demo Community Art Gallery","interest":"culture","indoor":true,"price_eur":0,"duration_hours":2}
+      ]
+    }
+  },
+  "meals": {
+    "any":{"daily_eur":30,"description":"Demo mixed-menu cafe: breakfast, lunch and dinner"},
+    "vegetarian":{"daily_eur":30,"description":"Demo vegetarian cafe: three meat-free meals"},
+    "vegan":{"daily_eur":32,"description":"Demo vegan kitchen: three plant-based meals"},
+    "gluten_free":{"daily_eur":34,"description":"Demo gluten-free kitchen: three gluten-free meals"}
+  },
+  "local_transport_daily_eur":8,
+  "reserve_eur":30
+}

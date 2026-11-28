@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": "string",
+          "const": "get_weather"
+        },
+        "arguments": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "arguments"
+      ],
+      "additionalProperties": false,
+      "description": "Look up simulated daily weather for the requested dates."
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": "string",
+          "const": "search_flights"
+        },
+        "arguments": {
+          "type": "object",
+          "properties": {
+            "max_price_eur": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "max_price_eur"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "arguments"
+      ],
+      "additionalProperties": false,
+      "description": "Find simulated round-trip flights Prague to destination. Price is for one adult including baggage."
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": "string",
+          "const": "search_hotels"
+        },
+        "arguments": {
+          "type": "object",
+          "properties": {
+            "max_nightly_eur": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "supplier": {
+              "type": "string",
+              "enum": [
+                "primary",
+                "backup"
+              ]
+            }
+          },
+          "required": [
+            "max_nightly_eur",
+            "supplier"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "arguments"
+      ],
+      "additionalProperties": false,
+      "description": "Find simulated lodging by nightly price cap. On empty primary results replan using backup supplier."
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": "string",
+          "const": "search_activities"
+        },
+        "arguments": {
+          "type": "object",
+          "properties": {
+            "indoor_only": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "indoor_only"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "arguments"
+      ],
+      "additionalProperties": false,
+      "description": "Find simulated activities matching the user interests. indoor_only false returns both indoor and outdoor."
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": "string",
+          "const": "build_itinerary"
+        },
+        "arguments": {
+          "type": "object",
+          "properties": {
+            "flight_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hotel_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "activity_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "maxItems": 7,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "flight_id",
+            "hotel_id",
+            "activity_ids"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "arguments"
+      ],
+      "additionalProperties": false,
+      "description": "Assemble a day-by-day itinerary from previously returned IDs. Checks dates, weather, pace, dietary needs and total budget."
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": "string",
+          "const": "ask_user"
+        },
+        "arguments": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "arguments"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

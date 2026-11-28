@@ -1,0 +1,6 @@
+{
+  "origin":"Prague", "destination":"Lisbon",
+  "start_date":"2027-05-10", "end_date":"2027-05-12",
+  "budget_eur":550, "pace":"balanced",
+  "interests":["culture","history","nature"], "dietary":"vegetarian"
+}

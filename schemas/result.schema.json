@@ -1,0 +1,404 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "const": "success"
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "itinerary": {
+          "type": "object",
+          "properties": {
+            "destination": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origin": {
+              "type": "string",
+              "minLength": 1
+            },
+            "start_date": {
+              "type": "string",
+              "minLength": 1
+            },
+            "end_date": {
+              "type": "string",
+              "minLength": 1
+            },
+            "travelers": {
+              "type": "integer",
+              "const": 1
+            },
+            "currency": {
+              "type": "string",
+              "const": "EUR"
+            },
+            "simulated": {
+              "type": "boolean",
+              "const": true
+            },
+            "preferences": {
+              "type": "object",
+              "properties": {
+                "pace": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "interests": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "dietary": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "pace",
+                "interests",
+                "dietary"
+              ],
+              "additionalProperties": false
+            },
+            "flight": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "return_price_eur": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "return_price_eur"
+              ],
+              "additionalProperties": false
+            },
+            "hotel": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "nightly_eur": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "nights": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "nightly_eur",
+                "nights"
+              ],
+              "additionalProperties": false
+            },
+            "days": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "weather": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "activities": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "time": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "interest": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "indoor": {
+                          "type": "boolean"
+                        },
+                        "price_eur": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "duration_hours": {
+                          "type": "integer",
+                          "minimum": 1
+                        }
+                      },
+                      "required": [
+                        "time",
+                        "id",
+                        "name",
+                        "interest",
+                        "indoor",
+                        "price_eur",
+                        "duration_hours"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "free_time": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "meals": {
+                    "type": "object",
+                    "properties": {
+                      "dietary": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "daily_eur": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "dietary",
+                      "daily_eur",
+                      "description"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "local_transport_eur": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "day_total_eur": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "date",
+                  "weather",
+                  "activities",
+                  "free_time",
+                  "meals",
+                  "local_transport_eur",
+                  "day_total_eur"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 2,
+              "maxItems": 7
+            },
+            "budget": {
+              "type": "object",
+              "properties": {
+                "limit_eur": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "breakdown": {
+                  "type": "object",
+                  "properties": {
+                    "round_trip_flight_eur": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "lodging_eur": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "food_eur": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "local_transport_eur": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "activities_eur": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "reserve_eur": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "round_trip_flight_eur",
+                    "lodging_eur",
+                    "food_eur",
+                    "local_transport_eur",
+                    "activities_eur",
+                    "reserve_eur"
+                  ],
+                  "additionalProperties": false
+                },
+                "total_eur": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "remaining_eur": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "within_budget": {
+                  "type": "boolean",
+                  "const": true
+                }
+              },
+              "required": [
+                "limit_eur",
+                "breakdown",
+                "total_eur",
+                "remaining_eur",
+                "within_budget"
+              ],
+              "additionalProperties": false
+            },
+            "skipped_activities": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "id",
+                  "reason"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "destination",
+            "origin",
+            "start_date",
+            "end_date",
+            "travelers",
+            "currency",
+            "simulated",
+            "preferences",
+            "flight",
+            "hotel",
+            "days",
+            "budget",
+            "skipped_activities",
+            "assumptions"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "status",
+        "steps",
+        "itinerary"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "const": "needs_clarification"
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "status",
+        "question"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "const": "error"
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "code",
+        "message"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

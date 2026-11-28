@@ -1,0 +1,34 @@
+ÚKOL 3 – PLÁNOVAČ CEST (VARIANTA A)
+
+1. Nainstaluj Python 3.10 nebo novější a Ollamu: https://ollama.com/download
+2. Spusť Ollamu a otevři PowerShell v této složce.
+3. Stáhni model:
+   ollama pull qwen2.5:1.5b
+4. Spusť první příklad:
+   python plan.py examples/lisbon.json --output results/lisbon.json
+5. Spusť druhý příklad s ukázkou zotavení po chybě:
+   python plan.py examples/rome.json --fail-once search_hotels --output results/rome.json
+
+Pokud příkaz python nefunguje, použij místo něj py.
+Žádný API klíč ani instalace balíčků přes pip není potřeba.
+
+BEZ MODELU MŮŽEŠ HNED OVĚŘIT DODANÉ VÝSLEDKY:
+   python verify_traces.py
+   python -m unittest discover -s tests -v
+
+CO SE ODEVZDÁVÁ:
+Celý projekt v Git repozitáři, zejména kód, README a složka traces se dvěma
+úplnými záznamy skutečných běhů. Nahraj jej jako nový repozitář úkolu 3.
+Původní úkol 2 má vlastní repozitář.
+
+JAK TO VYSVĚTLIT U OBHAJOBY:
+Model vrací strukturované JSON volání nástroje. Python toto volání ověří,
+spustí funkci a předá výsledek modelu pro další rozhodnutí. Vlastní smyčka je
+v travel_agent/agent.py. Nástrojů je pět: počasí, lety, hotely, aktivity a
+sestavení itineráře. Ceny a počasí jsou simulované. Výběr nástrojů a jejich
+parametrů dělá skutečný lokální jazykový model. Python počítá rozpočet a
+kontroluje výsledný plán. Při chybě dostane model informaci pro opravu nebo
+položí doplňující otázku. Smyčka má omezený počet kroků.
+
+V traces/SUMMARY.md je přehled obou dodaných běhů. Ty byly pořízeny přes
+llama.cpp se stejnou rodinou modelu Qwen; přesný postup je v README.
