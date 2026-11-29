@@ -236,11 +236,18 @@ traces/                    two actual successful runs + reports + results
 verify_traces.py            offline tool replay/consistency check
 ```
 
-The folder is a local Git repository. To submit it, create a new GitHub
-repository, for example `AI_for_Development-Ukol3`, and push this project there,
-including `traces/`. Keep generated `results/` and downloaded model files out of
-Git. The supplied ZIP contains the source and deliverables; the local working
-folder also contains the initialized Git repository.
+GitHub repository: [Robin270-unicorn/BAIS-Ukol-3](https://github.com/Robin270-unicorn/BAIS-Ukol-3).
+The repository includes the source, examples, tests, README and both complete
+successful traces in `traces/`. Keep generated `results/` and downloaded model
+files out of Git. To get the project on another computer:
+
+```powershell
+git clone https://github.com/Robin270-unicorn/BAIS-Ukol-3.git
+cd BAIS-Ukol-3
+```
+
+The supplied ZIP contains the same source and deliverables, including local Git
+history. Follow the Quick start section above after cloning or extracting it.
 
 ## References
 

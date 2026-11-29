@@ -18,7 +18,8 @@ BEZ MODELU MŮŽEŠ HNED OVĚŘIT DODANÉ VÝSLEDKY:
 
 CO SE ODEVZDÁVÁ:
 Celý projekt v Git repozitáři, zejména kód, README a složka traces se dvěma
-úplnými záznamy skutečných běhů. Nahraj jej jako nový repozitář úkolu 3.
+úplnými záznamy skutečných běhů. Repozitář úkolu 3 je zde:
+https://github.com/Robin270-unicorn/BAIS-Ukol-3
 Původní úkol 2 má vlastní repozitář.
 
 JAK TO VYSVĚTLIT U OBHAJOBY:
