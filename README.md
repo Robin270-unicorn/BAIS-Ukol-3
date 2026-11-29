@@ -127,9 +127,9 @@ uniqueness and numeric bounds. Both model actions and final results are checked.
 weather checks.
 
 Costs come from the tools. All arithmetic is Python integer arithmetic, not
-model-generated prices. The total includes **return flights + nights of lodging
-+ three meals per day + local transport for every day + scheduled activities
-+ EUR 30 reserve**. The planner refuses fixed costs above the budget and omits
+model-generated prices. The total includes **return flights, nights of lodging,
+three meals per day, local transport for every day, scheduled activities and a
+EUR 30 reserve**. The planner refuses fixed costs above the budget and omits
 activities that do not fit the remaining budget or schedule. Omitted IDs and
 assumptions are included in the output. An activity is never charged twice.
 Each `day_total_eur` is that day's meals, transport and activities; flight,
